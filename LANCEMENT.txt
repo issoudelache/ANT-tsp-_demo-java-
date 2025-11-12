@@ -1,0 +1,52 @@
+═══════════════════════════════════════════════════════════════
+   🐜 ACO TSP SOLVER - GUIDE DE LANCEMENT
+═══════════════════════════════════════════════════════════════
+
+PROBLÈME ACTUEL : Répertoire build verrouillé par IntelliJ
+--------------------------------------------------------
+
+⚠️ SOLUTION 1 : Lancer depuis IntelliJ IDEA
+------------------------------------------
+1. Dans IntelliJ IDEA, ouvrez la classe App.java
+   Emplacement : src/main/java/com/antdemo/view/App.java
+
+2. Cliquez sur la flèche verte ▶️ à côté de la méthode main()
+
+3. L'application JavaFX devrait se lancer avec :
+   - Onglet "🎨 Simulation ACO" avec animations de fourmis
+   - Onglet "📊 Benchmarks"
+
+⚠️ SOLUTION 2 : Fermer IntelliJ et lancer en ligne de commande
+------------------------------------------------------------
+1. FERMEZ COMPLÈTEMENT IntelliJ IDEA
+
+2. Ouvrez PowerShell dans le dossier du projet
+
+3. Lancez :
+   .\gradlew.bat run
+
+📋 MODIFICATIONS EFFECTUÉES
+-------------------------
+✅ Réduction de la hauteur de la fenêtre (700px au lieu de 650px)
+✅ Réduction de la hauteur du canvas d'animation (280px au lieu de 320px)
+✅ Réduction de la hauteur du graphique de convergence (200px max)
+✅ Le bouton "Exécuter N Cycles" garde l'animation des fourmis
+
+🎨 INTERFACE
+-----------
+L'interface est maintenant optimisée pour tenir dans une fenêtre normale.
+Tous les boutons doivent être visibles sans défilement.
+
+Les animations de fourmis sont actives pour :
+- ▶️ 1 Cycle Animé : montre une animation complète d'un cycle
+- ⚡ Exécuter N Cycles : montre les fourmis pendant toute l'exécution
+
+🐛 EN CAS DE PROBLÈME
+--------------------
+Si la fenêtre est encore trop grande :
+- L'application est maintenant configurée avec minHeight=650px
+- La fenêtre peut être redimensionnée manuellement
+- Tous les éléments restent accessibles
+
+═══════════════════════════════════════════════════════════════
+
